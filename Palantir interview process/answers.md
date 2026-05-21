@@ -228,22 +228,35 @@
 
 ---
 
-## 11. 8 Minutes of Questions for the Interviewer
+## 11. Questions for the Interviewer
 
-> Ask 3-4 of these depending on time. Lead with the ones most important to you.
+> I've already had a chance to ask most of my prepared questions to other interviewers. These are the remaining ones.
 
-1. **"Is there any appetite at Palantir for the kind of AI wargaming / geopolitical simulation work I'm building? If I could bring a government contract for this tool, how would that work?"**
+1. **"If I were to bring Palantir a contract on my own time — say, a government contract for the AI wargaming / geopolitical simulation tool I've been building — how would that work? What does that process look like internally?"**
 
-2. **"I want to build deep technical skills. How feasible is it for an FDE to internally transition to a Delta or Dev role over time?"**
+2. **"I'm curious about Palantir's internal organizational structure. I understand you have Echoes and Deltas. Is there a team lead over them, and then maybe a product lead over that? Can you walk me through the hierarchy — where it starts and how it goes from there?"**
+   - *Follow-on*: How do business development functions work? Are there designated teams that handle BD with the USG, and how do people end up in those roles?
 
-3. **"If I came in with an existing tool and a contract — is there any version of an acqui-hire, or would it be better to keep the tool as a separate entity that partners with Palantir?"**
+3. **"There's been a lot of talk about the 'SaaS-pocalypse' — the idea that AI is making it trivially easy to rebuild vertical SaaS products. I'm curious how those internal discussions look at Palantir. Is there a concern that this could lower the barrier to entry for competitors?"**
 
-4. **"When you're hiring FDEs, are you looking for raw clay you can mold, or the finished statue of David? What matters more — raw potential or existing skills?"**
+4. **"What's your greatest strength and what's your greatest weakness?"**
 
-5. **"Why is there a New York USG office? I would have expected all government work to run through DC."**
+> **📌 Note**: Mention the MIT research I'm currently doing.
 
-6. **"What's your honest take on Palantir's culture? What surprised you about it — positively or negatively?"**
+---
 
-7. **"Do you have any feedback for me on how I should proceed in the application process? Anything I should emphasize or prepare for in the next round?"**
+## 12. Greatest Strength & Greatest Weakness
 
-8. **"What's the most interesting problem you've personally worked on at Palantir?"**
+**Greatest Strength — I can talk to anybody:**
+
+- Even growing up in school, I was one of those kids who was friends with the whole football team but also the weird kid in the back of the bus
+- I've just always been curious about everybody, and as a result I learned from everybody
+- I think this is an incredibly important skill in something like defense tech, where the builders and the consumers are so different
+- To be able to talk to both of them and understand their needs is a very crucial skill
+
+**Greatest Weakness — Neuroticism:**
+
+- I spend a lot of time worrying about things I shouldn't worry about — *Did that person take that the wrong way? Should I have sent that email? Is this person mad at me?*
+- The worst manifestation of neuroticism is being so scared that you're paralyzed into inaction — that's something I always have to watch out for
+- The way I'm dealing with it is **not** trying to get rid of it. The good part about neuroticism is that it makes you **obsessed**
+- Instead of trying to eliminate it, I try to **direct it** — obsess over useful things instead of useless things
