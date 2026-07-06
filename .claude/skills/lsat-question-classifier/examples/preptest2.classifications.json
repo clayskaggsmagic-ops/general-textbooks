@@ -1,0 +1,718 @@
+{
+  "title": "LSAT PrepTest 2 (October 1991)",
+  "sections": [
+    {
+      "name": "Section I — Reading Comprehension",
+      "meta": "28 questions · 35 minutes",
+      "note": "Reading Comprehension is entirely Down-family here: the passage is trustworthy and the correct answer is derived from it. The two EXCEPT stems (Q7, Q24) are hybrids — the base task is still Positive Down, but the credited response is the one choice the passage does NOT support. (Per-question explanations are omitted for this section by request.)",
+      "explain": false,
+      "rows": [
+        {
+          "q": 1,
+          "type": "Detail / role of an example",
+          "family": "PD",
+          "ans": "C"
+        },
+        {
+          "q": 2,
+          "type": "Inference (what the phrase obscures)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 3,
+          "type": "Author's view (would agree)",
+          "family": "PD",
+          "ans": "D"
+        },
+        {
+          "q": 4,
+          "type": "Role of a detail (mentions … in order to)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 5,
+          "type": "Author's view (would agree re: requirement)",
+          "family": "PD",
+          "ans": "A"
+        },
+        {
+          "q": 6,
+          "type": "Inference (aspect author values most)",
+          "family": "PD",
+          "ans": "D"
+        },
+        {
+          "q": 7,
+          "type": "Inference EXCEPT (passage answers all but…)",
+          "family": "PD",
+          "ans": "E",
+          "note": "EXCEPT — base family is inference; credited answer is the question the passage does NOT address"
+        },
+        {
+          "q": 8,
+          "type": "Interpretation (uses phrase to imply)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 9,
+          "type": "Detail (attitude reflected in writings)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 10,
+          "type": "Interpretation / role of phrase",
+          "family": "PD",
+          "ans": "E"
+        },
+        {
+          "q": 11,
+          "type": "Inference (regarding the writers' work)",
+          "family": "PD",
+          "ans": "C"
+        },
+        {
+          "q": 12,
+          "type": "Inference of a view (Stilgoe would agree)",
+          "family": "PD",
+          "ans": "D"
+        },
+        {
+          "q": 13,
+          "type": "Primary purpose",
+          "family": "PD",
+          "ans": "A"
+        },
+        {
+          "q": 14,
+          "type": "Primary purpose",
+          "family": "PD",
+          "ans": "D"
+        },
+        {
+          "q": 15,
+          "type": "Application / inference (if pond dried up)",
+          "family": "PD",
+          "ans": "D"
+        },
+        {
+          "q": 16,
+          "type": "Inference / application (if winter warm)",
+          "family": "PD",
+          "ans": "A"
+        },
+        {
+          "q": 17,
+          "type": "Detail (dimorphism occurs because)",
+          "family": "PD",
+          "ans": "A"
+        },
+        {
+          "q": 18,
+          "type": "Application (example of a regulatory response)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 19,
+          "type": "Detail / inference (summer generation likely to)",
+          "family": "PD",
+          "ans": "E"
+        },
+        {
+          "q": 20,
+          "type": "Role of a detail (experiments illustrate)",
+          "family": "PD",
+          "ans": "C"
+        },
+        {
+          "q": 21,
+          "type": "Organization / structure of passage",
+          "family": "PD",
+          "ans": "A"
+        },
+        {
+          "q": 22,
+          "type": "Primary purpose (primarily concerned with)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 23,
+          "type": "Author's view (what Constitution does)",
+          "family": "PD",
+          "ans": "E"
+        },
+        {
+          "q": 24,
+          "type": "Inference EXCEPT (each contributed but…)",
+          "family": "PD",
+          "ans": "B",
+          "note": "EXCEPT — base family is inference; credited answer is the one factor the passage does NOT suggest"
+        },
+        {
+          "q": 25,
+          "type": "Inference / explanation (applicable only because)",
+          "family": "PD",
+          "ans": "B"
+        },
+        {
+          "q": 26,
+          "type": "Author's view (author believes WPR…)",
+          "family": "PD",
+          "ans": "C"
+        },
+        {
+          "q": 27,
+          "type": "Author's view (would agree re: Cambodia)",
+          "family": "PD",
+          "ans": "A"
+        },
+        {
+          "q": 28,
+          "type": "Detail (provisions compel President to)",
+          "family": "PD",
+          "ans": "D"
+        }
+      ]
+    },
+    {
+      "name": "Section II — Logical Reasoning",
+      "meta": "24 questions · 35 minutes",
+      "note": "A representative LR spread: Positive Down dominates (inference, parallel, method, must-be-true), with Positive Up for assumption / strengthen / resolve, Negative Up for weaken, and a lone Negative Down for the 'conflicts with the passage' stem.",
+      "explain": true,
+      "rows": [
+        {
+          "q": 1,
+          "type": "Parallel reasoning",
+          "family": "PD",
+          "ans": "D",
+          "why": "The task is to find the argument with the same shape as the stimulus (a rhetorical-question false analogy). That is matching what already exists, not transforming it — the trusted stimulus validates the answer. Same type, they go together: Positive Down."
+        },
+        {
+          "q": 2,
+          "type": "Interpretation of a speaker's assumption",
+          "family": "PD",
+          "ans": "E",
+          "why": "Borderline call. 'Explained on the assumption' sounds like an Up shibboleth, but the tense test says Down: Bill 'HAS interpreted' — we identify the reading he already gave, and the credited answer is just Ann's remark converted ('only campers…'), no new concepts (Down's new-info presumption). Confirm your tutor's convention."
+        },
+        {
+          "q": 3,
+          "type": "Necessary assumption (depends on)",
+          "family": "PU",
+          "ans": "E",
+          "why": "'The conclusion DEPENDS ON the assumption that' — the assumption, taken as trustworthy, is what keeps the stimulus's conclusion standing. The answer does the work on the argument, supportively: Positive Up."
+        },
+        {
+          "q": 4,
+          "type": "Resolve / explain a discrepancy",
+          "family": "PU",
+          "ans": "D",
+          "why": "'Which one of the following, IF TRUE, most helps to EXPLAIN' — TVA sits on the answer choice, and the credited answer brings genuinely new information (fresh clippings decompose fast and the heat kills the bacteria) that reconciles the stimulus's apparent conflict: Positive Up."
+        },
+        {
+          "q": 5,
+          "type": "Flaw (identifies an error)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'Most clearly IDENTIFIES an error in the author's reasoning' — identifying/describing what the text already does (present tense, no transformation). The flawed stimulus validates the description of itself: Positive Down."
+        },
+        {
+          "q": 6,
+          "type": "Main point",
+          "family": "PD",
+          "ans": "B",
+          "why": "Find the conclusion already sitting in the text — repeating it, not transforming it. The stimulus validates the answer and no new info is allowed: Positive Down."
+        },
+        {
+          "q": 7,
+          "type": "Weaken",
+          "family": "NU",
+          "ans": "A",
+          "why": "'Which one of the following, IF TRUE, would WEAKEN' — TVA on the answer, and 'weaken' is a negative transitive verb with the answer as actor and the argument as the thing acted upon: Negative Up."
+        },
+        {
+          "q": 8,
+          "type": "Method (characterizes the response)",
+          "family": "PD",
+          "ans": "E",
+          "why": "'Most accurately CHARACTERIZES David's response' — a present-tense description of what the exchange already contains (David ignores Alice's actual reasons). Stimulus validates answer: Positive Down."
+        },
+        {
+          "q": 9,
+          "type": "Inference",
+          "family": "PD",
+          "ans": "B",
+          "why": "'Can be INFERRED from the passage' — the trusted stimulus (regulation is certain + regulation raises costs) proves the answer. No new information tolerated: Positive Down."
+        },
+        {
+          "q": 10,
+          "type": "Strengthen",
+          "family": "PU",
+          "ans": "C",
+          "why": "'Which one of the following, IF TRUE, would most STRENGTHEN' — the answer acts on the argument to make it better, and new info is welcome (the advertisers expected sales to fall if they stayed): Positive Up."
+        },
+        {
+          "q": 11,
+          "type": "Consistent-with a claim (not the other)",
+          "family": "PD",
+          "ans": "B",
+          "why": "Direction is Down — both trusted claims are used to test each answer choice. Sign is a hybrid: the credited answer must be PERMITTED by the biologist's claim (positive) and RULED OUT by the politician's (negative). Filed under the dominant positive/derive task: Positive Down."
+        },
+        {
+          "q": 12,
+          "type": "Method / describe the reasoning",
+          "family": "PD",
+          "ans": "A",
+          "why": "'In the passage, the author…' — pure present-tense description of what the argument already does (supports its conclusion by attacking the evidence for the opposite view). Positive Down."
+        },
+        {
+          "q": 13,
+          "type": "Must be true (conditional chain)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'ASSUME the premises above TO BE TRUE… which must be true' — explicit TVA on the stimulus. Chaining the conditionals (salaries kept pace ⇒ prices did not outrun affordability) derives the answer: Positive Down."
+        },
+        {
+          "q": 14,
+          "type": "Weaken / challenge the conclusion",
+          "family": "NU",
+          "ans": "C",
+          "why": "'Which one of the following, IF TRUE, would best CHALLENGE the conclusion' — TVA on the answer; 'challenge' is a negative shibboleth with the answer acting on the stimulus (Oct/Nov 1929 rates were high vs. surrounding years): Negative Up."
+        },
+        {
+          "q": 15,
+          "type": "Parallel reasoning",
+          "family": "PD",
+          "ans": "B",
+          "why": "'Most closely PARALLELS the reasoning' — match the existing conditional structure (a blanket rule applied to a specific case). Identifying same type, no transformation: Positive Down."
+        },
+        {
+          "q": 16,
+          "type": "Inference (properly inferred)",
+          "family": "PD",
+          "ans": "E",
+          "why": "'Can be PROPERLY INFERRED from the passage' — the stimulus's own figures (slope injuries fell, so their share of the total dropped) prove the answer. Beware choices importing new causal claims: Positive Down."
+        },
+        {
+          "q": 17,
+          "type": "Conflicts-with the passage",
+          "family": "ND",
+          "ans": "B",
+          "why": "'CONFLICTS WITH information in the passage' — the trusted stimulus is used AGAINST the answer: what does the text deny? Stimulus acting on the answer with an oppositional sign: Negative Down (the rarest family, as your notes predict)."
+        },
+        {
+          "q": 18,
+          "type": "Weaken",
+          "family": "NU",
+          "ans": "B",
+          "why": "'Which one of the following, IF TRUE, would most WEAKEN' — the answer attacks the argument by supplying a new alternative explanation (egg viability rises with each trial, so it isn't experience doing the work): Negative Up."
+        },
+        {
+          "q": 19,
+          "type": "Necessary assumption (depends on)",
+          "family": "PU",
+          "ans": "D",
+          "why": "'An assumption UPON WHICH the argument DEPENDS' — the answer (lack of flying time is a real contributor to pilot error) props up the leap from 'classroom training won't compensate' to 'rethink the approach.' Answer validates stimulus: Positive Up."
+        },
+        {
+          "q": 20,
+          "type": "Parallel flaw",
+          "family": "PD",
+          "ans": "C",
+          "why": "'FLAWED in a way most similar' — match the existing invalid shape (All S are I; some I are tax-free ⇒ some S are tax-free). Identifying the same (bad) type: Positive Down."
+        },
+        {
+          "q": 21,
+          "type": "Inference (properly inferred)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'Can be PROPERLY INFERRED from the passage' — the divergence-timing premises (red pandas split some 10 million years before giant pandas left the other bears) force the answer. Derived entirely from the stimulus: Positive Down."
+        },
+        {
+          "q": 22,
+          "type": "Strengthen EXCEPT (provides support EXCEPT)",
+          "family": "PU",
+          "ans": "A",
+          "why": "'Each of the following, IF TRUE, PROVIDES SUPPORT to the argument EXCEPT' — the base task is strengthen (answer acting on the stimulus, positive), so the family is Positive Up. The EXCEPT flips only the selection: four choices support the inhaler conclusion; the credited answer is the outlier that doesn't."
+        },
+        {
+          "q": 23,
+          "type": "Necessary assumption (depends on)",
+          "family": "PU",
+          "ans": "E",
+          "why": "'An assumption ON WHICH the argument DEPENDS' — the answer (the three listed causes are the only candidates) is required before the author can conclude 'it must instead be the inhalers.' Answer validates stimulus: Positive Up."
+        },
+        {
+          "q": 24,
+          "type": "Inference",
+          "family": "PD",
+          "ans": "E",
+          "why": "'Which one of the following CAN BE INFERRED from the passage' — the trusted premises (artists' political views are rarely insightful, yet 'rarely' ≠ 'never') prove the modest answer. No transformation: Positive Down."
+        }
+      ]
+    },
+    {
+      "name": "Section III — Analytical Reasoning (Logic Games)",
+      "meta": "24 questions · 35 minutes",
+      "note": "Games live entirely in the Down family: every answer is derived from the rule set (the stimulus), never transformed by a new fact. 'Must / could be true' and determination questions are Positive Down; 'cannot be true / must be false / can be false' are Negative Down. A local 'if…' clause is a temporary addition to the stimulus, not the answer acting on it, so it never makes a question 'Up.'",
+      "explain": true,
+      "rows": [
+        {
+          "q": 1,
+          "type": "Determination (last two hired)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'WHO were the last two workers to be hired?' — chain the sequencing rules and read the ordering straight off. The trusted rule set validates a single answer; no new info enters: Positive Down."
+        },
+        {
+          "q": 2,
+          "type": "Determination (hired on fourth day)",
+          "family": "PD",
+          "ans": "A",
+          "why": "A present-tense determination forced by the fixed rules — identify who occupies the fourth day. Stimulus validates answer: Positive Down."
+        },
+        {
+          "q": 3,
+          "type": "Determination (how many before Jessup)",
+          "family": "PD",
+          "ans": "A",
+          "why": "'EXACTLY HOW MANY workers were hired before Jessup' — a count forced by the ordering rules. Deriving from what is already fixed: Positive Down."
+        },
+        {
+          "q": 4,
+          "type": "Must be true",
+          "family": "PD",
+          "ans": "E",
+          "why": "'Which one of the following MUST BE TRUE' — the rules force the answer. Positive (it asserts) and Down (derived): Positive Down."
+        },
+        {
+          "q": 5,
+          "type": "Determination (earliest day Garcia could)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'What is the EARLIEST day on which Garcia COULD have been hired' — a determination bounded by the rules; the answer is read off the constraints, not brought in from outside: Positive Down."
+        },
+        {
+          "q": 6,
+          "type": "Must be true",
+          "family": "PD",
+          "ans": "D",
+          "why": "'MUST BE TRUE' — forced by the floor rules. Positive Down."
+        },
+        {
+          "q": 7,
+          "type": "Cannot be true",
+          "family": "ND",
+          "ans": "E",
+          "why": "'Which one of the following CANNOT be true' — the rules RULE OUT the answer. What does the text deny? Oppositional sign, still derived from the stimulus: Negative Down."
+        },
+        {
+          "q": 8,
+          "type": "Could be true (local)",
+          "family": "PD",
+          "ans": "A",
+          "why": "'If J on 4 and K on 5, which one of the following CAN BE TRUE' — the 'if' adds a temporary fact to the stimulus (not the answer acting on it), so direction stays Down. 'Can be true' = a permitted state: Positive Down."
+        },
+        {
+          "q": 9,
+          "type": "Cannot be true (local)",
+          "family": "ND",
+          "ans": "E",
+          "why": "'If O on 2, which one of the following CANNOT be true' — the local condition is folded into the rules, then the answer is ruled out: Negative Down."
+        },
+        {
+          "q": 10,
+          "type": "Must be false (local)",
+          "family": "ND",
+          "ans": "C",
+          "why": "'If M on 4, which one of the following MUST BE FALSE' — 'must be false' is the denial shibboleth; derived from the locally augmented rules: Negative Down."
+        },
+        {
+          "q": 11,
+          "type": "Must be true",
+          "family": "PD",
+          "ans": "B",
+          "why": "'MUST BE TRUE' — forced by the rules. Positive Down."
+        },
+        {
+          "q": 12,
+          "type": "Must be true (local)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'If O on 4 and P on 2, which one of the following MUST BE TRUE' — local facts plus the rules force the answer: Positive Down."
+        },
+        {
+          "q": 13,
+          "type": "Cannot be true (local)",
+          "family": "ND",
+          "ans": "A",
+          "why": "'If exactly eight days in country X, which one of the following CANNOT be true' — denial derived from the augmented rules: Negative Down."
+        },
+        {
+          "q": 14,
+          "type": "Determination (greatest days in X, local)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'What is the GREATEST total number of days she can spend in X' — a bounded determination read off the constraints. It asserts a value, derived: Positive Down."
+        },
+        {
+          "q": 15,
+          "type": "Must be false (local)",
+          "family": "ND",
+          "ans": "D",
+          "why": "'If 3 days in Y and 7 in Z, which one of the following MUST BE FALSE' — denial from the augmented rules: Negative Down."
+        },
+        {
+          "q": 16,
+          "type": "Must be true (local)",
+          "family": "PD",
+          "ans": "B",
+          "why": "'If Nomo is in X and Hannah maximizes days in Nomo…, which one MUST BE TRUE' — the rules plus the local maximizing force the answer: Positive Down."
+        },
+        {
+          "q": 17,
+          "type": "Determination (greatest days in Y, local)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'GREATEST total number of days she can spend in Y' — a bounded determination: Positive Down."
+        },
+        {
+          "q": 18,
+          "type": "Determination (complete list of possibles)",
+          "family": "PD",
+          "ans": "E",
+          "why": "'A COMPLETE AND ACCURATE LIST of the dogs that CAN be greyhounds' — determine the full set the rules permit. Identifying what's possible, derived from the stimulus: Positive Down."
+        },
+        {
+          "q": 19,
+          "type": "Cannot be true",
+          "family": "ND",
+          "ans": "B",
+          "why": "'Which one of the following statements CANNOT be true' — ruled out by the rules: Negative Down."
+        },
+        {
+          "q": 20,
+          "type": "Must be (which dog must be male)",
+          "family": "PD",
+          "ans": "E",
+          "why": "'Which one of the following dogs MUST be male' — a forced assignment from the counting and ribbon rules. Positive (a 'must'), Down (derived): Positive Down."
+        },
+        {
+          "q": 21,
+          "type": "Can be false",
+          "family": "ND",
+          "ans": "A",
+          "why": "'Which one of the following statements CAN BE FALSE' — you are finding the one claim the rules do NOT force to be true (its negation is permitted). That is denial of necessity — a negative task, still derived from the rules: Negative Down."
+        },
+        {
+          "q": 22,
+          "type": "Can be false (local)",
+          "family": "ND",
+          "ans": "E",
+          "why": "'If Q is female, which one of the following CAN BE FALSE' — the local fact is added, then you find the non-forced claim: Negative Down."
+        },
+        {
+          "q": 23,
+          "type": "Must be true (local)",
+          "family": "PD",
+          "ans": "B",
+          "why": "'If T wins the fourth-place ribbon, which one MUST BE TRUE' — local fact plus the rules force the answer: Positive Down."
+        },
+        {
+          "q": 24,
+          "type": "Could be true",
+          "family": "PD",
+          "ans": "D",
+          "why": "'Which one of the following COULD BE TRUE' — identify the single state the rules permit while the other four are impossible. Positive (a permitted possibility), Down (tested against the fixed rules): Positive Down."
+        }
+      ]
+    },
+    {
+      "name": "Section IV — Logical Reasoning",
+      "meta": "25 questions · 35 minutes",
+      "note": "The heavier 'Up' section: note the cluster of assumption / strengthen / principle stems. Watch the direction traps — Q2 and Q8 read 'the statements above support which conclusion' (stimulus → answer = Down), the reverse of Q7/Q25 'which, if true, supports the argument' (answer → stimulus = Up).",
+      "explain": true,
+      "rows": [
+        {
+          "q": 1,
+          "type": "Principle the argument relies on",
+          "family": "PU",
+          "ans": "C",
+          "why": "'The argument TACITLY APPEALS TO which principle' — in 'X appeals to Y,' the principle (answer) is the support the argument leans on, so the answer validates the stimulus. It supplies the bridging premise the argument needs to reach its conclusion: Positive Up."
+        },
+        {
+          "q": 2,
+          "type": "Inference (statements support conclusion)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'The statements above most strongly SUPPORT the conclusion that' — here the STIMULUS is the actor doing the supporting and the answer is acted upon. Stimulus validates answer, derived with no new info: Positive Down. (Direction trap — contrast Q7/Q25, where the answer supports the stimulus.)"
+        },
+        {
+          "q": 3,
+          "type": "Method EXCEPT (author does each EXCEPT)",
+          "family": "PD",
+          "ans": "E",
+          "why": "'The author DOES each of the following EXCEPT' — describing techniques already present in the argument (present tense, no new info), so the base family is Positive Down. EXCEPT only selects the technique NOT used."
+        },
+        {
+          "q": 4,
+          "type": "Flaw of a rebuttal (ineffective because)",
+          "family": "PD",
+          "ans": "A",
+          "why": "'Antoine's response is INEFFECTIVE BECAUSE' — identify the flaw already sitting in his reply (he answers a revenue rationale Giselle never gave). Describing the text, not transforming it: Positive Down."
+        },
+        {
+          "q": 5,
+          "type": "Weaken (invalidate use of ratings)",
+          "family": "NU",
+          "ans": "B",
+          "why": "'Which one of the following, IF TRUE, would tend to INVALIDATE use of the ratings' — TVA on the answer; 'invalidate' is a negative transitive verb with the answer attacking the agency's purpose (weather, not personnel, drives lateness): Negative Up."
+        },
+        {
+          "q": 6,
+          "type": "Flaw",
+          "family": "PD",
+          "ans": "B",
+          "why": "'A FLAW in the reasoning… is that this argument…' — name the defect already in the stimulus (it fails to exclude a non-vinegar acidic liquid). Present-tense description: Positive Down."
+        },
+        {
+          "q": 7,
+          "type": "Strengthen (evidence favoring new theory)",
+          "family": "PU",
+          "ans": "D",
+          "why": "'EVIDENCE that would strongly FAVOR the new theory over the traditional' — the answer, taken as true, is new data that boosts one theory over the other. Answer acting supportively on the stimulus: Positive Up."
+        },
+        {
+          "q": 8,
+          "type": "Inference (provides most support for)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'The information above PROVIDES THE MOST SUPPORT FOR which conclusion' — the stimulus is the support-giver and the answer is acted upon. Derived from the trusted text: Positive Down. (Direction trap — compare Q7.)"
+        },
+        {
+          "q": 9,
+          "type": "Necessary assumption (requires)",
+          "family": "PU",
+          "ans": "D",
+          "why": "'The argument REQUIRES the assumption that' — the answer is the premise the argument cannot stand without (foreign-made parts are the poorly-constructed ones). Answer validates stimulus: Positive Up."
+        },
+        {
+          "q": 10,
+          "type": "Strengthen EXCEPT (supports claim EXCEPT)",
+          "family": "PU",
+          "ans": "D",
+          "why": "'Each of the following, IF TRUE, SUPPORTS the claim above EXCEPT' — the base task is strengthen (answer acting on the stimulus, positive), so the family is Positive Up. EXCEPT selects the one choice that fails to support."
+        },
+        {
+          "q": 11,
+          "type": "Flaw (problem with the reasoning)",
+          "family": "PD",
+          "ans": "B",
+          "why": "'Identifies a PROBLEM with the director's decision process' — describe the reasoning error already made (he can't infer 'some liked it' from 'some disliked it'). Positive Down."
+        },
+        {
+          "q": 12,
+          "type": "Strengthen / repair the argument",
+          "family": "PU",
+          "ans": "A",
+          "why": "'Which one of the following, IF TRUE, ESTABLISHES that the second reason does not cancel the first' — TVA on the answer; the new fact repairs and props up the doctor's argument. Answer aids stimulus: Positive Up."
+        },
+        {
+          "q": 13,
+          "type": "Point at issue (disagree on whether)",
+          "family": "PD",
+          "ans": "B",
+          "why": "'Alia and Martha DISAGREE ON WHETHER' — identify the proposition already in dispute between them (whether good consequences can ethically justify the act). Read off the exchange, no new info: Positive Down."
+        },
+        {
+          "q": 14,
+          "type": "Strengthen",
+          "family": "PU",
+          "ans": "E",
+          "why": "'Which one of the following would STRENGTHEN the author's conclusion' — the answer, taken as true, boosts the causal claim (half of last year's top-priority cases were the now-excluded types). Answer acting on stimulus: Positive Up."
+        },
+        {
+          "q": 15,
+          "type": "Necessary assumption (depends on)",
+          "family": "PU",
+          "ans": "A",
+          "why": "'The argument DEPENDS ON which assumption' — the answer (the pet lovers DID get the 10% signatures) is required for the 'voted down by the majority' conclusion to follow. Answer validates stimulus: Positive Up."
+        },
+        {
+          "q": 16,
+          "type": "Weaken (cast doubt on)",
+          "family": "NU",
+          "ans": "C",
+          "why": "'Which one of the following, IF TRUE, would CAST DOUBT ON the experimenters' conclusion' — TVA on the answer; 'cast doubt' is a negative verb with the answer attacking the fusion claim (the helium-4 was no more than ordinary air holds): Negative Up."
+        },
+        {
+          "q": 17,
+          "type": "Sufficient assumption (would permit conclusion)",
+          "family": "PU",
+          "ans": "A",
+          "why": "'An assumption that would PERMIT the conclusion to be properly drawn' — the answer supplies exactly the bridge (can't-express-the-whole-truth ⇒ can't furnish definitive proof) that makes the argument valid. Answer validates stimulus: Positive Up."
+        },
+        {
+          "q": 18,
+          "type": "Inference / application (expected result)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'Which one of the following CAN BE EXPECTED as a result' — apply the trusted stimulus (the plants remove formaldehyde) to the added premise. Derived, not transformed: Positive Down."
+        },
+        {
+          "q": 19,
+          "type": "Main conclusion (structured to lead to)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'The passage is STRUCTURED TO LEAD TO which conclusion' — find the endpoint the given reasoning already builds toward (houseplants can offset some poor ventilation). Deriving from the text: Positive Down."
+        },
+        {
+          "q": 20,
+          "type": "Parallel reasoning (structure most like)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'A logical structure MOST LIKE that of the argument' — match the valid form (all normals lack the trait; this one has it ⇒ it isn't normal). Identifying the same type: Positive Down."
+        },
+        {
+          "q": 21,
+          "type": "Must be true (if all true…)",
+          "family": "PD",
+          "ans": "E",
+          "why": "'If ALL of the statements above are TRUE, which one MUST ALSO be true' — explicit TVA on the stimulus; chain the conditionals to derive the answer (imperfect ear ⇒ not completely efficient). Positive Down."
+        },
+        {
+          "q": 22,
+          "type": "Parallel flaw (both logical flaws)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'Exhibits BOTH of the logical FLAWS' — match the two-error shape (affirming the consequent plus a reversed conditional). Identifying the same (bad) type: Positive Down."
+        },
+        {
+          "q": 23,
+          "type": "Inference (can be properly concluded)",
+          "family": "PD",
+          "ans": "C",
+          "why": "'Which one of the following CAN BE PROPERLY CONCLUDED from the claims' — the ad's own claims ('no pill stops pain more quickly') force the guarded answer. Derived, no new info: Positive Down."
+        },
+        {
+          "q": 24,
+          "type": "Method (method used to counter)",
+          "family": "PD",
+          "ans": "D",
+          "why": "'Most accurately expresses the METHOD used to counter the automakers' position' — describe the technique already used (contrast their current stance with the past stance events disproved). Positive Down."
+        },
+        {
+          "q": 25,
+          "type": "Strengthen (lends most support)",
+          "family": "PU",
+          "ans": "A",
+          "why": "'Which one of the following, IF TRUE, LENDS THE MOST SUPPORT to the automakers' position' — the answer, taken as true, bolsters their stance (tighter rules make economical compliance harder). Answer acting supportively on the stimulus: Positive Up."
+        }
+      ]
+    }
+  ]
+}
